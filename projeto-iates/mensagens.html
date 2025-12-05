@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxo - Mensagens</title>
+    <link rel="shortcut icon" href="images/barco2.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/default.css" />
+    
+    <style>
+      /* Estilos da Tabela */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        table-layout: fixed; /* Força o navegador a respeitar as larguras */
+      }
+      th, td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        text-align: left;
+        vertical-align: middle;
+        word-wrap: break-word; /* Quebra textos muito longos (como emails gigantes) */
+      }
+      th {
+        background-color: #f2f2f2;
+        color: #333;
+        text-transform: uppercase;
+        font-size: 0.9em;
+      }
+
+      /* Classes de estado da mensagem */
+      .nao-lida {
+        font-weight: bold;
+        color: #000;
+        background-color: #fff;
+      }
+      .lida {
+        font-weight: normal;
+        color: #555;
+        background-color: #f9f9f9;
+      }
+
+      /* Estilos dos Botões */
+      .btn-acao {
+        padding: 6px 12px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 0.85em;
+        margin-right: 5px;
+        transition: opacity 0.3s;
+      }
+      .btn-acao:hover {
+        opacity: 0.8;
+      }
+      .btn-visualizar {
+        background-color: #28a745; /* Verde */
+        color: white;
+      }
+      .btn-excluir {
+        background-color: #dc3545; /* Vermelho */
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header>
+        <div id="title">
+          <img src="images/barco1.png" alt="ícone de barco" />
+          <div class="headtitle">
+            <h1>Luxo</h1>
+            <h2>Mensagens Recebidas</h2>
+          </div>
+        </div>
+        <nav>
+          <ul class="navmenu">
+            <li><a href="index.html">Sair</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <div class="pagtitle">
+          <div class="bgtitle"></div>
+          <h2>Lista de Mensagens</h2>
+        </div>
+
+        <div style="overflow-x:auto;">
+          <table id="tabela-mensagens">
+            <thead>
+              <tr>
+                <th style="width: 20%;">Nome</th>
+                <th style="width: 25%;">E-mail</th>
+                <th>Mensagem</th>
+                <th style="width: 200px;">Ações</th> 
+              </tr>
+            </thead>
+            <tbody id="corpo-tabela">
+              <!-- O JavaScript preencherá aqui -->
+            </tbody>
+          </table>
+        </div>
+
+      </main>
+    </div>
+
+    <footer>
+      <p>© 2023 por Luxo aluguel de iates</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/jquery-3.6.4.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
